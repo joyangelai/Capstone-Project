@@ -24,7 +24,9 @@ This repository contains the core components of the project focused on predictin
 
 ## 🔗 Deployment
 
-A live version of the project is available [here](https://capstone-project-2025.streamlit.app). 
+A live version of the project is available [here](https://capstone-project-2025.streamlit.app). ----> THIS APP IS NO LONGER SUPPORTED!
+
+## NEW DEPLOYMENT COMING UP!!
 
 ## 📌 Additional Notes
 
